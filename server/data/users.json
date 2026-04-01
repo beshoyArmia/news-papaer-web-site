@@ -1,0 +1,96 @@
+[
+  {
+    "id": "042ccd2e-6cad-41d4-92dd-e9ad582bb02e",
+    "username": "besho",
+    "password": "$2b$10$N0nsTssIFOxOGPdURa9hpeg6icb4V3TR8rCUGYyWwmb0BO.I5SLr2",
+    "token": "17f5ec3c-4518-44b3-b7fe-ad3e7f9fa1e0"
+  },
+  {
+    "id": "0bb8d71e-8786-4b14-b88c-d95984d1eea1",
+    "username": "a",
+    "password": "$2b$10$MzrsNJhedue2MRkI1EH/o.79ZWCL8GqhoknSIONxp7MD/vyOU0akm",
+    "token": "0003d9e0-fca6-4582-a59e-2fc2e6b2e5b8"
+  },
+  {
+    "id": "6fedd121-ca9b-4659-bc3a-2310adf233bd",
+    "username": "admin",
+    "password": "$2b$10$uS0y62xBDi6B3yWd8xGmiuNLFqsSx07PXZDjOak8dHjB1AFhWShyK",
+    "token": "bc207c30-fae6-4bbe-ba6a-9b9e5a4e5b9c",
+    "isAdmin": true,
+    "email": "admin@example.com"
+  },
+  {
+    "id": "8a4211de-a20a-437c-9bfa-04ac1eff41a3",
+    "username": "ب",
+    "password": "$2b$10$1hhspzH3Ic.vxAmG0tRTN.6D/Z0jBVswVXIfyADAH227C349N7mHC",
+    "token": "22dc0bcd-2394-478c-b702-dd29d8541824"
+  },
+  {
+    "id": "05676ac4-cd58-4ce9-9c3e-d63b7a1df8dd",
+    "username": "الل",
+    "password": "$2b$10$UbcvBy1r.41OdaRfoK7rv.eKZ8NlDI.yDDRosHnr/FDA68Qm6BApy",
+    "token": "f1e4606e-7a08-44cd-ac6b-625185d4f8bb"
+  },
+  {
+    "id": "cc00597f-893d-4c7e-aebe-2581e443e064",
+    "username": "عللة",
+    "password": "$2b$10$xr6qclXpTLj7gY0IOI7JIeqevaztZdXTKsWLi3irmZ.8C/TmG2qXO",
+    "token": "e280f0a6-ac54-468e-bc7c-a0605131ec47"
+  },
+  {
+    "id": "46c0b0f7-147c-4b4e-8c79-88591433e295",
+    "username": "bb",
+    "email": "beshoarmia0@gmail.com",
+    "password": "$2b$10$DAsT9t7l2Ur8j28pcGaPme/QwalPyRh9zrDRZg45Cm0D/MW2MjqTq",
+    "token": "0877a8e7-c532-4b7e-9dc7-b28a0793de52",
+    "isAdmin": false
+  },
+  {
+    "id": "ec140c14-7c39-4a51-a88b-3cf1630182f3",
+    "username": "ابة",
+    "email": "hedraremon111@gmail.com",
+    "password": "$2b$10$kjudWUcj1N39VpSBOqpza.B6GyokLuoUhcF9oycT1yqk6dXWdzFB2",
+    "token": "96dd5f55-7d04-4e14-815b-50ba5fc1945d",
+    "isAdmin": false
+  },
+  {
+    "id": "998f5da4-14af-4d73-8a21-86b4bdbced46",
+    "username": "hedra",
+    "email": "hedraremon123@gmail.com",
+    "password": "$2b$10$OdvxyXP7ezFpBnSPTdhHHu.xZXxMyepn9XJYolVTepJKN68KJoOoG",
+    "token": "ba82e913-8cc1-4f49-aa03-931ed80025d3",
+    "isAdmin": false
+  },
+  {
+    "id": "895caa72-e194-45e5-b65d-eb3d9d8e6c98",
+    "username": "Hfvh",
+    "email": "hrcgdchg@gmail.com",
+    "password": "$2b$10$kzZ4kT0hYcVewFarPSYSPOgRKKNecEvK8f06mlDD8rk.gJ5pkAfgW",
+    "token": "e734b8a1-4f4c-434f-b424-0d1c5333c22e",
+    "isAdmin": false
+  },
+  {
+    "id": "86ddb13d-74cd-4031-95d9-f0c3aea4d07a",
+    "username": "Keryakos ",
+    "email": "kerooegypt2030@gmail.com",
+    "password": "$2b$10$sqa0ucMNv2G3QiCGPinc9OYLohjaq64/c3uoHT.4PXEZGxIRqW9Cu",
+    "token": "413f995e-aa08-414c-affa-16e2d729be83",
+    "isAdmin": false
+  },
+  {
+    "id": "a7e67bf9-7b13-46f0-becc-11c8ed9ee67e",
+    "username": "Clgx",
+    "email": "jf.comfk@gmail.com",
+    "password": "$2b$10$90OfxI97sRllyccj3q3ukOVPlJLPsuT6YsR6JmN2rSLPgIZoDM/t.",
+    "token": "0065c323-9fe1-42b9-8b0f-25cd575471b9",
+    "isAdmin": false
+  },
+  {
+    "id": "50008c27-6db3-4ea6-9604-b815c6640f6b",
+    "username": "تيتبو",
+    "email": "hedran111@gmail.com",
+    "password": "$2b$10$8HTQniirV1ut1O5AOLkq2OCAblRzxDiu2lddB7.fOWwJwVy.OwTa6",
+    "token": "eafda524-0e49-4cee-af83-bf64e7ca9314",
+    "isAdmin": false
+  }
+]

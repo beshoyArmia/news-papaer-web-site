@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Newsroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="apple-touch-icon" href="app_icon.png">
+  <script>
+    if(localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark-theme');
+  </script>
+</head>
+
+<body>
+  <header class="site-header news-header">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <div class="brand-text">
+        <h1>لوحة المحرر – News</h1>
+        <p class="tagline">إدارة القصص والصور في ثوانٍ</p>
+      </div>
+    </div>
+    <div class="top-controls">
+      <button id="installAppBtn" style="display:none;">📲 تنزيل التطبيق</button>
+      <button id="themeToggleBtn">🌙</button>
+      <button id="loadFeed">تحديث الأخبار</button>
+      <div class="auth-controls">
+        <span id="loggedUser"></span>
+        <button id="logoutBtn">تسجيل الخروج</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Admin-only composer -->
+  <div class="composer">
+    <input id="userName" placeholder="اسم المحرر" aria-label="اسم المحرر">
+    <input id="photoFile" type="file" accept="image/*" aria-label="Choose photo">
+    <input id="photoCaption" placeholder="انشر خبر " aria-label="وصف الصورة">
+    <button id="uploadBtn">نشر الخبر</button>
+  </div>
+
+  <main class="feed-stage">
+    <section class="feed-panel">
+      <div id="feedStatus" class="feed-status"></div>
+      <div id="feed" class="feed"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="theme-pwa.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+[
+  {
+    "src": "Screenshot 2025-07-16 215523.png",
+    "description": "Morning team huddle — planning the day's tasks and priorities.",
+    "author": "Team Lead",
+    "time": "2025-07-16T21:55:23"
+  },
+  {
+    "src": "Screenshot 2025-07-16 215830.png",
+    "description": "Prototype UI we reviewed in today's meeting.",
+    "author": "Product",
+    "time": "2025-07-16T21:58:30"
+  },
+  {
+    "src": "Screenshot 2025-07-16 223308.png",
+    "description": "Design notes and color exploration.",
+    "author": "Designer",
+    "time": "2025-07-16T22:33:08"
+  },
+  {
+    "src": "Screenshot 2025-07-16 232746.png",
+    "description": "Testing layout on mobile viewport.",
+    "author": "QA",
+    "time": "2025-07-16T23:27:46"
+  },
+  {
+    "src": "Screenshot 2025-07-16 232952.png",
+    "description": "Accessibility checklist and notes.",
+    "author": "Accessibility",
+    "time": "2025-07-16T23:29:52"
+  },
+  {
+    "src": "Screenshot 2025-07-16 233024.png",
+    "description": "Finalized hero component.",
+    "author": "Frontend",
+    "time": "2025-07-16T23:30:24"
+  },
+  {
+    "src": "Screenshot 2025-07-16 235231.png",
+    "description": "Deployment preview screenshot.",
+    "author": "DevOps",
+    "time": "2025-07-16T23:52:31"
+  },
+  {
+    "src": "Screenshot 2025-07-17 005113.png",
+    "description": "Evening fixes and patch notes.",
+    "author": "Backend",
+    "time": "2025-07-17T00:51:13"
+  },
+  {
+    "src": "Screenshot 2025-07-17 013201.png",
+    "description": "User flow diagrams for onboarding.",
+    "author": "UX",
+    "time": "2025-07-17T01:32:01"
+  },
+  {
+    "src": "Screenshot 2025-07-17 124236.png",
+    "description": "Analytics dashboard snapshot.",
+    "author": "Data",
+    "time": "2025-07-17T12:42:36"
+  },
+  {
+    "src": "Screenshot 2025-07-21 133809.png",
+    "description": "Feature branch comparison results.",
+    "author": "CI",
+    "time": "2025-07-21T13:38:09"
+  },
+  {
+    "src": "Screenshot 2025-07-22 200342.png",
+    "description": "Customer feedback highlights.",
+    "author": "Support",
+    "time": "2025-07-22T20:03:42"
+  },
+  {
+    "src": "Screenshot 2025-07-22 200442.png",
+    "description": "Release notes for v1.2.",
+    "author": "Product",
+    "time": "2025-07-22T20:04:42"
+  }
+]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="apple-touch-icon" href="app_icon.png">
+  <script>
+    if(localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark-theme');
+  </script>
+</head>
+<body>
+  <header class="site-header news-header">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <div class="brand-text">
+        <h1>News</h1>
+        <p class="tagline">انضم لمحرري الصور والأخبار</p>
+      </div>
+    </div>
+    <div class="top-controls" style="border-top:none; margin-top:20px; padding-top:0;">
+      <button id="installAppBtn" style="display:none;">📲 تنزيل التطبيق</button>
+      <button id="themeToggleBtn">🌙</button>
+    </div>
+  </header>
+  <main class="auth">
+    <h2>إنشاء حساب</h2>
+    <form id="signupForm">
+      <input id="signupUsername" placeholder="الاسم" required>
+      <input id="signupEmail" type="email" placeholder="البريد الإلكتروني" required>
+      <input id="signupPassword" type="password" placeholder="كلمة المرور" required>
+      <button id="signupSubmit" type="submit">إنشاء الحساب</button>
+    </form>
+    <div id="signupStatus" class="auth-status"></div>
+    <p>Already have an account? <a href="login.html">Sign in</a></p>
+  </main>
+  <script>
+    const signupForm = document.getElementById('signupForm');
+    const signupSubmit = document.getElementById('signupSubmit');
+    const signupStatus = document.getElementById('signupStatus');
+    signupForm.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const username = document.getElementById('signupUsername').value;
+      const email = document.getElementById('signupEmail').value;
+      const password = document.getElementById('signupPassword').value;
+      signupSubmit.disabled = true;
+      signupSubmit.textContent = 'جارٍ إنشاء الحساب...';
+      signupStatus.textContent = 'يتم حفظ بيانات حسابك الآن';
+      try{
+        const r = await fetch('/api/signup', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({ username, email, password })
+        });
+        const data = await r.json();
+        if(!r.ok){
+          alert(data.error||'Signup failed');
+          return;
+        }
+        localStorage.setItem('token', data.token);
+        localStorage.setItem('userName', data.username);
+        location.href = '/main.html';
+      }catch(err){
+        alert('Network error');
+      }finally{
+        signupSubmit.disabled = false;
+        signupSubmit.textContent = 'إنشاء الحساب';
+        signupStatus.textContent = '';
+      }
+    });
+  </script>
+  <script src="theme-pwa.js"></script>
+</body>
+</html>

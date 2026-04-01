@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="apple-touch-icon" href="app_icon.png">
+  <script>
+    if(localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark-theme');
+  </script>
+</head>
+<body>
+  <header class="site-header news-header">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <div class="brand-text">
+        <h1>News</h1>
+        <p class="tagline">ادخل لمتابعة أحدث الصور والأخبار</p>
+      </div>
+    </div>
+    <div class="top-controls" style="border-top:none; margin-top:20px; padding-top:0;">
+      <button id="installAppBtn" style="display:none;">📲 تنزيل التطبيق</button>
+      <button id="themeToggleBtn">🌙</button>
+    </div>
+  </header>
+  <main class="auth">
+    <h2>تسجيل الدخول</h2>
+    <form id="loginForm">
+      <input id="loginEmail" placeholder="البريد الإلكتروني" required>
+      <input id="loginPassword" type="password" placeholder="كلمة المرور" required>
+      <button id="loginSubmit" type="submit">دخول</button>
+    </form>
+    <div id="loginStatus" class="auth-status"></div>
+    <p>Don't have an account? <a href="signup.html">Create one</a></p>
+  </main>
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    const loginSubmit = document.getElementById('loginSubmit');
+    const loginStatus = document.getElementById('loginStatus');
+    loginForm.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const email = document.getElementById('loginEmail').value;
+      const password = document.getElementById('loginPassword').value;
+      loginSubmit.disabled = true;
+      loginSubmit.textContent = 'جارٍ تسجيل الدخول...';
+      loginStatus.textContent = 'يتم التحقق من بيانات الدخول';
+      try{
+        const r = await fetch('/api/login', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({ email, password })
+        });
+        const data = await r.json();
+        if(!r.ok){
+          alert(data.error||'Login failed');
+          return;
+        }
+        localStorage.setItem('token', data.token);
+        localStorage.setItem('userName', data.username);
+        if(data.username === 'admin'){
+          location.href = '/admin.html';
+        } else {
+          location.href = '/main.html';
+        }
+      }catch(err){
+        alert('Network error');
+      }finally{
+        loginSubmit.disabled = false;
+        loginSubmit.textContent = 'دخول';
+        loginStatus.textContent = '';
+      }
+    });
+  </script>
+  <script src="theme-pwa.js"></script>
+</body>
+</html>
